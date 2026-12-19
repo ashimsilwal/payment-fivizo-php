@@ -1,6 +1,15 @@
 {
   "name": "fivizo/payment-fivizo-sdk",
-  "description": "Official PHP SDK for Fivizo Payment Orchestration (payment.fivizo.com) — Fonepay Dynamic QR, eSewa ePay v2, and Khalti ePayment v2.",
+  "description": "Official PHP SDK by Fivizo Tech and Marketing (payment.fivizo.com) — Free Fonepay API, eSewa ePay v2, and Khalti ePayment v2 with 0% charge per transaction and zero fund custody.",
+  "homepage": "https://payment.fivizo.com",
+  "authors": [
+    {
+      "name": "Fivizo Tech and Marketing",
+      "email": "support@fivizo.com",
+      "homepage": "https://fivizo.com"
+    }
+  ],
+  "keywords": ["fivizo", "fonepay", "free-fonepay-api", "esewa", "khalti", "nepal", "payment-gateway", "zero-transaction-fee"],
   "type": "library",
   "license": "MIT",
   "require": {
